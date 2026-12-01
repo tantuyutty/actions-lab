@@ -1,5 +1,5 @@
 export function add(a, b) {
-  return a + b;
+  return a - b;
 }
 
 export function minus(a, b) {
@@ -13,3 +13,4 @@ export function times(a, b) {
 export function divide(a, b) {
   return a / b;
 }
+
